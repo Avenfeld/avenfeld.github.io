@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -347,6 +347,9 @@
     .pattern-item.paired .pattern-phrase { font-size: 1.15rem; }
     .pattern-item.paired .pull-quote-sm { margin: 0; font-size: 0.98rem; color: var(--muted); }
     .pattern-item.paired .pull-quote-sm cite { color: var(--muted); }
+    .bit-body { font-size: 0.98rem; color: var(--muted); line-height: 1.65; max-width: 640px; }
+    .bit-link { font-size: 0.85rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+    .bit-link:hover { color: var(--highlight); }
     .pattern-phrase {
       font-family: var(--serif);
       font-size: 1.05rem;
@@ -523,9 +526,10 @@
 
     /* MOBILE */
     @media (max-width: 640px) {
-      nav { padding: 1rem 1.5rem; }
-      .nav-links { gap: 1rem; }
-      .nav-links a { font-size: 0.78rem; }
+      nav { padding: 1rem 1.25rem; gap: 1rem; }
+      .nav-name { font-size: 0.9rem; white-space: nowrap; }
+      .nav-links { gap: 0.8rem; }
+      .nav-links a { font-size: 0.74rem; white-space: nowrap; }
       .hero, section { padding-left: 1.5rem; padding-right: 1.5rem; }
       .work-item { grid-template-columns: 1fr; gap: 0.75rem; }
       footer { padding: 1.5rem; flex-direction: column; align-items: flex-start; }
@@ -537,6 +541,7 @@
   <nav id="nav">
     <a href="#" class="nav-name">Matt Case</a>
     <ul class="nav-links">
+      <li><a href="#on-my-mind">On my mind</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#lead">Leadership</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -554,7 +559,7 @@
       </div>
       <div>
         <span class="hero-stat-num">100+</span>
-        <span class="hero-stat-label">titles worked on</span>
+        <span class="hero-stat-label">titles at Blindlight</span>
       </div>
       <div>
         <span class="hero-stat-num">$250M+</span>
@@ -568,6 +573,31 @@
     </div>
     <p class="scroll-cue">Keep reading</p>
   </div>
+
+  <hr class="section-rule" />
+
+  <!-- ON MY MIND: a rotating list of what Case is talking about now, newest first (3-4 items).
+       Each item can end with a link to the full thing: <a class="bit-link" href="...">Read the post &rarr;</a> -->
+
+  <section id="on-my-mind">
+    <p class="section-label">On my mind</p>
+    <h2 class="section-h2">Things I keep coming back to lately.</h2>
+    <div class="patterns-grid">
+      <div class="pattern-item paired">
+        <span class="pattern-phrase">I care about the who more than the what.</span>
+        <p class="bit-body">Put the right people together and you get a great game. Most of my job is getting the who right, then keeping them.</p>
+        <a class="bit-link" href="on-my-mind/the-who.html">See more &rarr;</a>
+      </div>
+      <div class="pattern-item paired">
+        <span class="pattern-phrase">Two feet planted.</span>
+        <p class="bit-body">Anything worth building needs one foot in the passion (you have to be a little bit insane) and one in reality. It's hard for one person to hold both, so I build it into who's around me: the team feeds the passion, the board keeps me honest.</p>
+      </div>
+      <div class="pattern-item paired">
+        <span class="pattern-phrase">Push the AI until it falls down.</span>
+        <p class="bit-body">Producers spend their careers building boxes around people, and we do the same thing to AI by instinct. Until you push it far enough to break, you don't know what it can't do.</p>
+      </div>
+    </div>
+  </section>
 
   <hr class="section-rule" />
 
@@ -755,19 +785,17 @@
 
     <p>What gets studios through a moment like this isn't a better tool or a bigger bet. It's leadership: getting a team aligned on what it's actually making, and keeping it there while everything around it moves. I think it's the most important skill in this next version of the industry, and the least practiced.</p>
 
-    <p>The other thing that has to change is how games get built. Film figured this out a long time ago: a small permanent core, the right team assembled for each project, and everyone back out into the world when it ships. Games still mostly build the studio first and look for something to make second. I think the next great games come from companies built the other way around.</p>
-
-    <p>At least, that's how I'm trying to build <a href="https://liminalproduction.com" target="_blank" rel="noopener" class="ip">Liminal</a>.</p>
+    <p>How games get built has to change too. I think the next great ones come from small permanent cores that assemble the right team for each project. That's what I'm building at <a href="https://liminalproduction.com" target="_blank" rel="noopener" class="ip">Liminal</a>.</p>
   </section>
 
   <hr class="section-rule" />
 
   <!-- CONTACT -->
   <section class="contact" id="contact">
-    <p class="section-label">Mission</p>
-    <h2>Any ambition worthy of its time will produce chaos. Leading teams through that is where I find great value.</h2>
-    <p>Time is the one thing nobody ever gets enough of. I want to spend mine on work that deserves it.</p>
-    <p>For me, for now, that's <a href="https://liminalproduction.com" target="_blank" rel="noopener" class="ip">Liminal</a>.</p>
+    <p class="section-label">Work with me</p>
+    <h2>Time is the one thing nobody ever gets enough of. I want to spend mine on work that deserves it.</h2>
+    <p>Most of mine goes to <a href="https://liminalproduction.com" target="_blank" rel="noopener" class="ip">Liminal</a>. Alongside it, I take on a small number of fractional executive producer and advisory roles: helping a team scope, pitch, fund or ship something ambitious, for a set number of hours a month and goals we agree on up front.</p>
+    <p>If that sounds like your team, get in touch.</p>
     <div class="contact-links">
       <a href="mailto:case@whoismattcase.com" class="btn btn-primary">case@whoismattcase.com</a>
       <a href="https://linkedin.com/in/avenfeld" target="_blank" rel="noopener" class="btn btn-secondary">Connect on LinkedIn &nearr;</a>
